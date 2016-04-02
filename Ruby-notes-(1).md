@@ -40,13 +40,20 @@ end
 
 x = y || z
 ```
+
+# Loop
+
+```ruby
 loop do 
  ...
 end
+```
 * break=Terminate the whole loop
 * next = Jump to the next loop
 * redo = Redo this loop
 * retry = Start the whole loop over
+
+# Iterators
 
 ```ruby
 1.upto(5) do |i|
@@ -61,3 +68,13 @@ fruits.each do |fruit|
   puts fruit.capitalize
 end
 ```
+
+```ruby
+fruits = ['banana', 'apple', 'pear']
+fruits.each_with_index do |index,fruit|
+  puts index
+  puts fruit
+end
+puts fruits.inspect
+```
+
