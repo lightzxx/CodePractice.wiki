@@ -54,3 +54,10 @@ end
 end
 ```
 > `i` can be anything. It's just a local variable that I am going to use inside my loop to keep track.
+
+```ruby
+fruits = ['banana', 'apple', 'pear']
+fruits.each do |fruit|
+  puts fruit.capitalize
+end
+```
