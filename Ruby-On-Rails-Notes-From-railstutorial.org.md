@@ -1,5 +1,6 @@
 # Initialization
 
+[Fetch setup and deploy steps on gorails](https://gorails.com/setup/osx/10.10-yosemite)
 ```
 $ rails _4.2.2_ new projectName
 $ cd projectName
