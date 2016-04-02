@@ -8,5 +8,35 @@
 * The value of a Ruby symbol's string part is the name of the symbol, minus the leading colon.
 * Multiple uses of the same symbol have the same object ID and are the same object.
 
+> * A symbol is a label used to identify a piece of data
+
+
+
 [The Ruby_Newbie Guide to Symbols](http://www.troubleshooters.com/codecorn/ruby/symbols.htm)
 
+# require_relative
+> We use require_relative for this because the location of the file we're loading is relative to th efile we're loading it from-- they're both in the same directory.
+
+```ruby
+array.uniq!
+```
+uniq happens in place
+
+* Use arrays when the order matters
+* use hashes when the label matters
+
+```ruby
+unless x 
+  x=y
+end
+
+x||=y
+
+if y
+  x = y
+else
+  x = z
+end
+
+x = y || z
+```
