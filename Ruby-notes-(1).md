@@ -1,7 +1,7 @@
 ```ruby
 
 ```
-
+# Symbol
 * symbol can not be changed at run time
 * A Ruby symbol is a thing that has both a number (integer) representation and a string representation.
 * The string representation is much more important and used much more often.
