@@ -40,3 +40,17 @@ end
 
 x = y || z
 ```
+loop do 
+ ...
+end
+* break=Terminate the whole loop
+* next = Jump to the next loop
+* redo = Redo this loop
+* retry = Start the whole loop over
+
+```ruby
+1.upto(5) do |i|
+  puts "Hello " + i.to_s
+end
+```
+> `i` can be anything. It's just a local variable that I am going to use inside my loop to keep track.
