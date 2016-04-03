@@ -36,3 +36,8 @@ An action like home has a corresponding view called `home.html.erb`
 * Write tests before refactoring code, focusing on testing error-prone code that's especially likely to break
 
 In practice, the guidelines above mean that we'll usually write controller and model tests first and integration tests (which test functionality across models, views, and controllers) second. And when we're writing application code that isn't particularly brittle or error-prone, or is likely to change (as is often the case with views_, we'll often skip testing altogether.
+
+
+`$ touch app/view/static_pages/about.html.erb`
+
+*touch* is designed to update the modification timestamp of a file or directory without otherwise affecting it, as a side-effect it creates a new (blank) file if one doesn't already exist. 
