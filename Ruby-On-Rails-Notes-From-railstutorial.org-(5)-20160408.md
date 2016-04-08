@@ -37,4 +37,6 @@ end
 
 `$ bundle exec rake db:rollback`
 
+* The email index represents an update to our data modelling requirement, which is handled in Rails using migrations.
 
+`$ rails generate migration add_index_to_users`
