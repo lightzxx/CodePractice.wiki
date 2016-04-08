@@ -40,3 +40,8 @@ end
 * The email index represents an update to our data modelling requirement, which is handled in Rails using migrations.
 
 `$ rails generate migration add_index_to_users`
+
+We will use `authenticate` method to sign registered users into our site.
+
+`if Rails.env.development?` to restrict the debug information to the development environment, which is one of three environments defined by default in Rails.
+
